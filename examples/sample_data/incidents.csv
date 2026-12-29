@@ -1,0 +1,2 @@
+incident_id,trip_id,driver_id,district_id,incident_timestamp,incident_type,severity,downtime_hours,estimated_cost_usd,cost_basis
+INC-000001,TRIP-00002328,DRV-0003,DIST-01,2026-11-30T07:29,vehicle_damage,low,2.6,1805.61,simulated
